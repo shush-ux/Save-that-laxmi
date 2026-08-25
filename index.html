@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Save That Lakshmi</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+    <main class="app">
+
+
+        <!-- HEADER -->
+
+        <header>
+
+            <h1>
+                💗 Save That Lakshmi 💗
+            </h1>
+
+            <p>
+                <strong>
+                    🌸 Track Your Money 🌸
+                </strong>
+            </p>
+
+        </header>
+
+
+        <!-- MONTH DISPLAY -->
+
+        <div class="month-heading">
+
+            <h2 id="selectedMonth">
+                August 2026
+            </h2>
+
+            <div class="monthly-total">
+
+                💸 Spent this month:
+
+                <strong id="monthlySpent">
+                    ₹0.00
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <!-- MONEY RECEIVED -->
+
+        <section class="card">
+
+            <h2>
+                🌸 Today's Money
+            </h2>
+
+            <p>
+                How much money did you receive?
+            </p>
+
+
+            <form id="moneyForm">
+
+                <input
+                    id="dailyMoney"
+                    type="text"
+                    inputmode="decimal"
+                    placeholder="₹ Enter amount"
+                    autocomplete="off"
+                >
+
+
+                <button type="submit">
+                    Add
+                </button>
+
+            </form>
+
+
+            <div
+                class="status"
+                id="moneyStatus">
+            </div>
+
+
+            <!-- MONEY HISTORY -->
+
+            <div class="money-history-section">
+
+                <h3>
+                    💰 Money Received
+                </h3>
+
+                <div id="moneyHistory">
+
+                    <p class="empty-history">
+                        No money received yet 🌸
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPENSE -->
+
+        <section class="card">
+
+            <h2>
+                💸 Add an Expense
+            </h2>
+
+
+            <form id="expenseForm">
+
+                <input
+                    id="expenseDate"
+                    type="date"
+                >
+
+
+                <input
+                    id="expense"
+                    type="text"
+                    inputmode="decimal"
+                    placeholder="₹ Amount"
+                    autocomplete="off"
+                >
+
+
+                <select id="category">
+
+                    <option value="Food">
+                        🍔 Food
+                    </option>
+
+                    <option value="Travel">
+                        🚌 Travel
+                    </option>
+
+                    <option value="Shopping">
+                        🛍️ Shopping
+                    </option>
+
+                    <option value="Entertainment">
+                        🎬 Entertainment
+                    </option>
+
+                    <option value="Miscellaneous">
+                        📦 Miscellaneous
+                    </option>
+
+                </select>
+
+
+                <button type="submit">
+                    Add
+                </button>
+
+            </form>
+
+
+            <div
+                class="status"
+                id="expenseStatus">
+            </div>
+
+        </section>
+
+
+        <!-- SUMMARY -->
+
+        <section class="summary">
+
+
+            <div class="summary-box">
+
+                <span>
+                    💰 Received
+                </span>
+
+                <strong id="totalReceived">
+                    ₹0.00
+                </strong>
+
+            </div>
+
+
+            <div class="summary-box">
+
+                <span>
+                    💸 Expenses
+                </span>
+
+                <strong id="totalExpenses">
+                    ₹0.00
+                </strong>
+
+            </div>
+
+
+            <div class="summary-box">
+
+                <span>
+                    🌸 Difference
+                </span>
+
+                <strong id="difference">
+                    ₹0.00
+                </strong>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- PIE CHART -->
+
+        <section class="card chart-card">
+
+            <h2>
+                🥧 Where Did My Money Go?
+            </h2>
+
+            <p>
+                See how your expenses are divided.
+            </p>
+
+
+            <div class="pie-wrapper">
+
+                <div
+                    class="pie-chart"
+                    id="pieChart">
+                </div>
+
+            </div>
+
+
+            <div
+                class="legend"
+                id="legend">
+            </div>
+
+        </section>
+
+
+        <!-- EXPENSE HISTORY -->
+
+        <section class="card">
+
+            <h2>
+                📋 Expense History
+            </h2>
+
+
+            <div id="expenseHistory">
+
+                <p class="empty-history">
+                    No expenses recorded yet 🌸
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- MONTHLY SPENDING -->
+
+        <section class="monthly-spending-section">
+
+            <h2>
+                📅 Monthly Spending
+            </h2>
+
+            <div id="monthlySpending"></div>
+
+        </section>
+
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
